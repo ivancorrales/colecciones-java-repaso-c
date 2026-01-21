@@ -74,7 +74,7 @@ public class Main {
 
         Actividad actividad = new Actividad();
         actividad.parteA_MapList(registros);
-
+        System.out.println("---------------------------------");
 //         Extra (cuando toque):
          actividad.parteB_MapMap_MaxPorAsignatura(registros);
     }
